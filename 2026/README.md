@@ -27,3 +27,12 @@ Aşağıdaki tablodan ilgili bölümün klasörüne giderek çalışmanızı ger
 
 ---
 *Not: 2026 yılı için Rapor ve Sunum dosyaları Drive üzerindedir. Sunum dosyaları PPoint `.pptx` ve rapor dosyaları Word `.docx` formatında yüklenecektir. Gerekir ise ilgili satırdaki uzantıyı tablo üzerinde güncelleyebilirsiniz.*
+
+---
+### 💡 Öğrenciler için Git Repo Kullanımı Tavsiyesi:
+1. Depoyu *Fork* ederek coğaltın. 
+2. Bilgisayarınıza *git clone* ile repoyu yada sadece ilgili bölümü çekin.
+3. Sadece sorumlu olduğunuz BOLUMXX klasöründeki dosyaları düzenleyin.
+4. Düzenleme bittiğinde *git commit* ve *git push* yapın.
+5. Ana deponuza *Pull Request* açarak onay bekleyiniz.
+6. Repo sahibi bu değişiklikleri inceleyip *Merge* ederek onaylayacaktır.
