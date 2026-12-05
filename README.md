@@ -5,7 +5,7 @@ Bu depo, Bilişim Güvenliği dersi kapsamında öğrencilerin dönem boyunca ge
 ## 📂 Dizin Yapısı
 
 
-	Guvenlik/                     (Repo Kök Dizini)
+	Guvenlik/                        (Repo Kök Dizini)
 	├── LICENSE                   (Mevcut GPL-3.0 lisans dosyanız)
 	├── README.md                 (Ana projeyi tanıtan dosya)
 	└── 2026/                     (Yıl klasörü)
